@@ -1,0 +1,8 @@
+[theme]
+primaryColor = "#6d4aff"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

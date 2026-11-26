@@ -1,0 +1,4 @@
+split,unknown_word_rate_%,reviews_truncated_%,checksum
+train,5.6,28.82,fa1094ad46
+validation,5.72,29.16,bb58cb0dd5
+test,5.76,28.52,4a9a24f5f5

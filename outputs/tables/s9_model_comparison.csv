@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-score,Training time (s),Epochs run,Best epoch,Parameters,Seconds per epoch
+Simple RNN,0.8201,0.7802,0.8931,0.8328,46.5,5,3,648321,9.3
+LSTM,0.8729,0.8746,0.8718,0.8732,45.6,6,4,673089,7.6
+GRU,0.8907,0.8892,0.8935,0.8913,26.6,5,3,665025,5.3
+Bidirectional LSTM,0.8804,0.8545,0.918,0.8851,38.8,4,2,706177,9.7

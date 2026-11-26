@@ -1,0 +1,11 @@
+{
+  "VOCAB_SIZE": 10000,
+  "MAX_LEN": 256,
+  "SEED": 42,
+  "PAD_TOKEN": "<PAD>",
+  "OOV_TOKEN": "<OOV>",
+  "label_map": {
+    "negative": 0,
+    "positive": 1
+  }
+}

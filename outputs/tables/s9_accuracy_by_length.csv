@@ -1,0 +1,5 @@
+,Short (<=128 words),Medium (129-256),"Long (>256, truncated)"
+Simple RNN,0.85,0.8391,0.7624
+LSTM,0.8914,0.8923,0.8253
+GRU,0.8998,0.9057,0.8586
+Bidirectional LSTM,0.8822,0.8972,0.8522

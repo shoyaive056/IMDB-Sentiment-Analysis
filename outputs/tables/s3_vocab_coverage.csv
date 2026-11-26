@@ -1,0 +1,6 @@
+vocabulary_size,share_of_all_word_occurrences_%
+1000,76.37
+5000,90.2
+10000,94.38
+20000,97.32
+30000,98.45

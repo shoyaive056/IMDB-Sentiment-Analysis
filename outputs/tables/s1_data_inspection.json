@@ -1,0 +1,21 @@
+{
+  "rows_raw": 50000,
+  "columns": [
+    "review",
+    "sentiment"
+  ],
+  "missing_values": {
+    "review": 0,
+    "sentiment": 0
+  },
+  "duplicate_reviews": 418,
+  "rows_after_duplicate_removal": 49582,
+  "reviews_with_html_before": 28968,
+  "reviews_with_html_after": 0,
+  "class_counts_after_cleaning": {
+    "positive": 24884,
+    "negative": 24698
+  },
+  "duplicates_after_preprocessing": 6,
+  "final_rows": 49576
+}

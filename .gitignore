@@ -1,0 +1,28 @@
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Source dataset and downloaded archive
+/data/*.csv
+/data/*.zip
+
+# Duplicate output tree from some notebook working directories
+/outputs/outputs/
+
+# Local editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Do not ignore outputs/models/*.keras; the trained models are required by the app.

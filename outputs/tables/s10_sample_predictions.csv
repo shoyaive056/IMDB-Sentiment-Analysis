@@ -1,0 +1,11 @@
+Expected,Review,Simple RNN,LSTM,GRU,Bidirectional LSTM
+Positive,An absolutely wonderful film. The acting was superb and the story...,Positive (89.6%),Positive (98.4%),Positive (98.7%),Positive (98.3%)
+Positive,"I loved every minute of it! Brilliant directing, a moving script...",Positive (96.6%),Positive (98.8%),Positive (98.2%),Positive (97.9%)
+Positive,"One of the best movies I have seen this year. Funny, touching and...",Positive (99.2%),Positive (99.9%),Positive (99.9%),Positive (99.7%)
+Positive,A charming and heartwarming story with great performances from the...,Positive (95.5%),Positive (92.7%),Positive (92.6%),Positive (95.1%)
+Negative,This was a complete waste of time. The plot made no sense and the...,Negative (96.8%),Negative (99.7%),Negative (99.0%),Negative (99.7%)
+Negative,"Boring, predictable and far too long. I almost fell asleep halfway...",Negative (93.8%),Negative (99.4%),Negative (97.9%),Negative (99.8%)
+Negative,"Awful script, wooden acting and a ridiculous ending. One of the...",Negative (88.4%),Negative (99.3%),Negative (98.7%),Negative (99.8%)
+Negative,I wanted to like it but it was dull and lifeless. A big...,Negative (96.4%),Negative (99.5%),Negative (99.0%),Negative (99.3%)
+Harder (negation),"The movie was not good at all, I expected much more from this...",Negative (91.2%),Negative (73.0%),Negative (75.7%),Negative (75.3%)
+Harder (sarcasm),"Great, another two hours of my life I will never get back.",Positive (86.8%),Positive (79.7%),Positive (66.0%),Positive (81.6%)

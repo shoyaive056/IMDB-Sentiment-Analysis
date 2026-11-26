@@ -1,0 +1,4 @@
+split,reviews,share_%,positive_share_%
+train,39660,80.0,50.19
+validation,4958,10.0,50.2
+test,4958,10.0,50.18

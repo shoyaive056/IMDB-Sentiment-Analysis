@@ -1,0 +1,3 @@
+sentiment,n_words,n_chars,n_exclaim,n_question,n_negation
+negative,231.21,1236.13,1.03,0.91,4.0
+positive,234.22,1269.09,0.93,0.39,2.87
