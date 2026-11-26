@@ -9,14 +9,14 @@ This repository contains the Streamlit application, the saved models and preproc
 The application has seven sections:
 
 1. **Overview** — project summary and model availability.
-2. **Review Analyzer** — validate a review, choose a trained model or compare all available models, and clear the input.
+2. **Review Analyzer** — predict with one trained model or compare available models.
 3. **Model Comparison** — inspect the saved test metrics and training information.
 4. **Performance Dashboard** — view saved metrics, confusion matrices, and training curves.
-5. **Error Analysis** — filter saved false-positive/false-negative examples by model and inspect errors shared by all four models.
+5. **Error Analysis** — inspect the available saved error-analysis data.
 6. **Dataset Explorer** — browse saved dataset and preprocessing summaries.
 7. **About & Methodology** — review the four architectures and workflow.
 
-The interface uses a consistent dark navy/indigo theme and responsive layouts. Predictions use the saved vocabulary and configuration; model files are cached after loading. The displayed sigmoid output is a model score, not calibrated confidence. Optional reports are shown only when their files exist.
+Predictions use the saved vocabulary and configuration. The displayed sigmoid output is a model score, not calibrated confidence. Optional reports are shown only when their files exist.
 
 ## Models and saved results
 
@@ -83,9 +83,9 @@ IMDB_Sentiment_Analysis_GitHub_Upload/
 
 ## Runtime and dependencies
 
-The app dependencies are pinned to versions tested with the saved models in the original Python 3.13.14 environment. Python 3.12 is the recommended deployment runtime because it is Streamlit Community Cloud's current default and the pinned packages publish compatible Linux wheels for it:
+The deployment dependencies are pinned to versions tested with the saved models in the original Python 3.13.14 environment:
 
-- Python 3.12 (recommended for Community Cloud)
+- Python 3.13
 - TensorFlow 2.21.0 (includes the Keras runtime)
 - Keras 3.15.1
 - NumPy 2.5.5
@@ -94,14 +94,12 @@ The app dependencies are pinned to versions tested with the saved models in the 
 
 Matplotlib, scikit-learn, Gradio, IPython, and Jupyter are not required by the Streamlit entry point. The saved figures are served as image files. The optional `src/predict_demo.py` Gradio demo is included for reference; install Gradio separately if you want to run it.
 
-The app's integration tests were run locally on Python 3.13.14. Python 3.12 package metadata and Linux wheel availability were checked, but a Python 3.12 environment was not available for local end-to-end testing.
-
 ## Run locally on Windows
 
-From this repository root, create a Python 3.12 environment and install the pinned app dependencies:
+From this repository root, create a Python 3.13 environment and install the pinned app dependencies:
 
 ```powershell
-py -3.12 -m venv .venv
+py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
@@ -128,12 +126,10 @@ Source repository: [shoyaive056/IMDB-Sentiment-Analysis](https://github.com/shoy
 3. Select repository `shoyaive056/IMDB-Sentiment-Analysis`.
 4. Select branch `main`.
 5. Set the main file path to `app.py`.
-6. In **Advanced settings**, select Python 3.12 (Community Cloud's default). The pinned package releases provide compatible Linux wheels for Python 3.12.
+6. In **Advanced settings**, select Python 3.13 to match the tested environment.
 7. Click **Deploy** and watch the build/runtime logs for dependency or model-loading errors.
 
 The public app URL is assigned by Streamlit after a successful deployment. This repository copy has not yet been deployed to Community Cloud.
-
-Community Cloud's documented Python-version control is the **Advanced settings** dropdown; no `runtime.txt` is needed for this deployment.
 
 ## Notes
 
