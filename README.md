@@ -121,20 +121,6 @@ The model-loading test loads each of the four saved `.keras` files and checks th
 
 Source repository: [shoyaive056/IMDB-Sentiment-Analysis](https://github.com/shoyaive056/IMDB-Sentiment-Analysis)
 
-## Deploy to Streamlit Community Cloud
-
-1. Sign in at [share.streamlit.io](https://share.streamlit.io/) using GitHub.
-2. Choose **Create app** and select **Yup, I have an app**.
-3. Select repository `shoyaive056/IMDB-Sentiment-Analysis`.
-4. Select branch `main`.
-5. Set the main file path to `app.py`.
-6. In **Advanced settings**, select Python 3.12 (Community Cloud's default). The pinned package releases provide compatible Linux wheels for Python 3.12.
-7. Click **Deploy** and watch the build/runtime logs for dependency or model-loading errors.
-
-The public app URL is assigned by Streamlit after a successful deployment. This repository copy has not yet been deployed to Community Cloud.
-
-Community Cloud's documented Python-version control is the **Advanced settings** dropdown; no `runtime.txt` is needed for this deployment.
-
 ## Notes
 
 - The original 50,000-review CSV, virtual environment, temporary files, and duplicate `outputs/outputs/` tree are excluded.
