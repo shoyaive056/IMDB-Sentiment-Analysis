@@ -6,17 +6,15 @@ This repository contains the Streamlit application, the saved models and preproc
 
 ## Features
 
-The application has seven sections:
+The **CINE·SCOPE** application organizes the project into five top-level sections:
 
-1. **Overview** — project summary and model availability.
-2. **Review Analyzer** — validate a review, choose a trained model or compare all available models, and clear the input.
-3. **Model Comparison** — inspect the saved test metrics and training information.
-4. **Performance Dashboard** — view saved metrics, confusion matrices, and training curves.
-5. **Error Analysis** — filter saved false-positive/false-negative examples by model and inspect errors shared by all four models.
-6. **Dataset Explorer** — browse saved dataset and preprocessing summaries.
-7. **About & Methodology** — review the four architectures and workflow.
+1. **Home** — editorial movie review spotlights, AI analyzer showcase, and recorded test highlights.
+2. **Movies** — searchable review spotlight discovery catalog and saved Stage 10 benchmark predictions (explicitly scoped to review text since movie catalog metadata is not in the dataset).
+3. **AI Review Analyzer** — conversational review analysis studio supporting single-model and four-model consensus predictions, sample chips, and token/OOV diagnostics.
+4. **Model Insights** — interactive hub for **Model Comparison**, **Performance Dashboard**, **Error Analysis**, and **Dataset Explorer**.
+5. **About** — architecture specifications, preprocessing methodology, and limitations.
 
-The interface uses a consistent dark navy/indigo theme and responsive layouts. Predictions use the saved vocabulary and configuration; model files are cached after loading. The displayed sigmoid output is a model score, not calibrated confidence. Optional reports are shown only when their files exist.
+The interface uses a dark editorial cinema theme (`#101318` / `#171C24` / `#E8B84A`), modular `ui/` components, Altair charts, and responsive layouts. Predictions use the saved vocabulary and configuration; model files are cached after loading. The displayed sigmoid output is a model score, not calibrated confidence. Optional reports are shown only when their files exist.
 
 ## Models and saved results
 
@@ -68,6 +66,24 @@ IMDB_Sentiment_Analysis_GitHub_Upload/
 │   ├── inference.py
 │   ├── predict_demo.py
 │   └── text_pipeline.py
+├── ui/
+│   ├── __init__.py
+│   ├── charts.py
+│   ├── components.py
+│   ├── data_loader.py
+│   ├── movie_catalog.py
+│   ├── styles.py
+│   └── pages/
+│       ├── __init__.py
+│       ├── about.py
+│       ├── analyzer.py
+│       ├── dashboard.py
+│       ├── dataset_explorer.py
+│       ├── error_analysis.py
+│       ├── model_comparison.py
+│       ├── model_insights.py
+│       ├── movies.py
+│       └── overview.py
 ├── tests/
 │   ├── test_inference.py
 │   └── test_preprocessing.py
@@ -79,7 +95,7 @@ IMDB_Sentiment_Analysis_GitHub_Upload/
     └── tables/
 ```
 
-`app.py` contains the seven sections; there is no separate `pages/` directory. The app resolves paths relative to its own file and does not load the dataset CSV.
+`app.py` serves as the entry point and routes to the modular CINE·SCOPE views under `ui/pages/`; there is no separate Streamlit `pages/` directory. The app resolves paths relative to its own file and does not load the dataset CSV.
 
 ## Runtime and dependencies
 
