@@ -4,6 +4,12 @@ Compare four trained recurrent neural networks for binary sentiment classificati
 
 This repository contains the Streamlit application, the saved models and preprocessing artifacts, and the evaluation outputs available from the original project. The app performs inference only; it does not train models or require the original dataset CSV.
 
+## Live Application
+
+**Explore CINE·SCOPE:** [Launch IMDB Movie Review Sentiment Analysis](https://imdb-sentiment-analysis-qkxwaschg7sykgappjxrwku.streamlit.app/)
+
+The application is publicly deployed on Streamlit Community Cloud. You can interact with the AI Review Analyzer, compare four trained RNN architectures, and explore the model evaluation results directly through the web interface.
+
 ## Features
 
 The **CINE·SCOPE** application organizes the project into five top-level sections:
@@ -93,52 +99,3 @@ IMDB_Sentiment_Analysis_GitHub_Upload/
     ├── models/
     ├── predictions/
     └── tables/
-```
-
-`app.py` serves as the entry point and routes to the modular CINE·SCOPE views under `ui/pages/`; there is no separate Streamlit `pages/` directory. The app resolves paths relative to its own file and does not load the dataset CSV.
-
-## Runtime and dependencies
-
-The app dependencies are pinned to versions tested with the saved models in the original Python 3.13.14 environment. Python 3.12 is the recommended deployment runtime because it is Streamlit Community Cloud's current default and the pinned packages publish compatible Linux wheels for it:
-
-- Python 3.12 (recommended for Community Cloud)
-- TensorFlow 2.21.0 (includes the Keras runtime)
-- Keras 3.15.1
-- NumPy 2.5.5
-- pandas 3.1.1
-- Streamlit 1.67.0
-
-Matplotlib, scikit-learn, Gradio, IPython, and Jupyter are not required by the Streamlit entry point. The saved figures are served as image files. The optional `src/predict_demo.py` Gradio demo is included for reference; install Gradio separately if you want to run it.
-
-The app's integration tests were run locally on Python 3.13.14. Python 3.12 package metadata and Linux wheel availability were checked, but a Python 3.12 environment was not available for local end-to-end testing.
-
-## Run locally on Windows
-
-From this repository root, create a Python 3.12 environment and install the pinned app dependencies:
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
-
-The app should open at `http://localhost:8501`. It does not need `data/IMDB Dataset.csv`.
-
-Run the included tests with:
-
-```powershell
-python -m unittest discover -s tests -v
-```
-
-The model-loading test loads each of the four saved `.keras` files and checks that inference returns a sigmoid score.
-
-## GitHub repository
-
-Source repository: [shoyaive056/IMDB-Sentiment-Analysis](https://github.com/shoyaive056/IMDB-Sentiment-Analysis)
-
-## Notes
-
-- The original 50,000-review CSV, virtual environment, temporary files, and duplicate `outputs/outputs/` tree are excluded.
-- No model was retrained and no evaluation result was changed.
-- Separate training-history and classification-report CSV files were not present in the source outputs; those views remain optional in the app.
